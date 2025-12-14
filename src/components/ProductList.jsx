@@ -4,7 +4,7 @@ function ProductList({ products, deleteProduct }) {
   return (
     <div className="bg-white shadow-lg p-6 rounded-xl">
       <h2 className="text-xl font-semibold mb-4">Liste des produits</h2>
-
+      
       {products.length === 0 ? (
         <p className="text-gray-500">Aucun produit ajouté.</p>
       ) : (

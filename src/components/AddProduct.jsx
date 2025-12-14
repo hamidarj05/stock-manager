@@ -26,6 +26,7 @@ function AddProduct({addProduct}){
                         placeholder="Le nom de produit"
                         className="border rounded-lg p-2 flex-1"
                         value={nom}
+                        required
                         onChange={(e)=>setNom(e.target.value)}
                     />
                     <input 
@@ -33,6 +34,7 @@ function AddProduct({addProduct}){
                         placeholder="Le prix de produit"
                         className="border rounded-lg p-2 flex-1"
                         value={prix}
+                        required
                         onChange={(e)=>setPrix(e.target.value)}
                     />
                     <input 
@@ -40,6 +42,7 @@ function AddProduct({addProduct}){
                         placeholder="La quantite de produit"
                         className="border rounded-lg p-2 flex-1"
                         value={quantite}
+                        required
                         onChange={(e)=>setQuantite(e.target.value)}
                     />
                     <button type="submit" 
