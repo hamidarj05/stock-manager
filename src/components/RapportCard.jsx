@@ -23,7 +23,7 @@ function Rapport({ products }) {
                         </h2>
 
                         <p className="text-slate-700 font-bold leading-relaxed mb-4">
-                            {price} Mad
+                            {price} $
                         </p>
                     </div>
                 </div>

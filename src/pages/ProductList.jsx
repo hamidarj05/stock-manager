@@ -38,7 +38,7 @@ function ProductList({ products, deleteProduct, modifierProduct }) {
                 <div>
                   <p className="font-semibold text-gray-800">{p.Nom}</p>
                   <p className="text-sm text-gray-600">
-                    Prix : <span className="font-medium">{p.Prix} MAD</span>
+                    Prix : <span className="font-medium">{p.Prix} $</span>
                   </p>
                   <p className="text-sm text-gray-600">
                     Quantité : <span className="font-medium">{p.Quantite}</span>
@@ -59,7 +59,11 @@ function ProductList({ products, deleteProduct, modifierProduct }) {
                   </button>
 
                   <button
-                    onClick={() => deleteProduct(p.id)}
+                    onClick={() =>{ 
+                      if (window.confirm("Are U sure ?")){
+                        deleteProduct(p.id)
+                      }}
+                    }
                     className="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition ml-5"
                   >
                     Supprimer
